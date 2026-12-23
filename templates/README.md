@@ -8,6 +8,7 @@
 |---|---|---|---|
 | `SRS-01-problem.md` | `srs/SRS-01-problem.md` | 2 | A1 |
 | `SRS-02-requirements.md` | `srs/SRS-02-requirements.md` | 3 | A1 |
+| `W03-ai-interview.md` | `srs/W03-ai-interview.md` | 3 | ไม่คิดคะแนน |
 | `SRS-03-models.md` | `srs/SRS-03-models.md` | 4 | A1 |
 | `SRS-04-change.md` | `srs/SRS-04-change.md` | 6–7 | ไม่อยู่ใน A1 (ใช้ต่อในเล่ม Design) |
 | `DES-01-architecture.md` | `design/DES-01-architecture.md` | 7 | A2 |

@@ -31,6 +31,8 @@
 
 ## ใช้ repo นี้อย่างไร
 
+ใบงานและลิงก์ของแต่ละครั้งอยู่ที่ [labs/ ของ repo แม่แบบ](https://github.com/se-rmutl/engse206-team-template/tree/main/labs)
+
 1. ถึงคาบที่เริ่มส่วนใด ให้คัดลอกแม่แบบจาก [templates/](templates/) ไปวางตามตาราง แล้วเขียนในไฟล์ที่คัดลอกไป
 2. ภาพทุกภาพวาดใน draw.io เก็บต้นฉบับและ .png ไว้ใน [diagrams/](diagrams/)
 3. งานเดี่ยวอยู่ใน [individual/](individual/) แต่ละคน commit ไฟล์ของตัวเองจากบัญชีตัวเอง
