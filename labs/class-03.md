@@ -7,7 +7,7 @@
 | ของ | ใช้เมื่อไร |
 |---|---|
 | [ภาพรวม 10 ขั้น พร้อมตัวอย่าง](https://se-rmutl.github.io/engse206/slides/w03-lab-steps.html) | ดูว่าขั้นนี้ทำอะไร และเสร็จหรือยัง |
-| [เช็กชีต กรอกเองได้](https://se-rmutl.github.io/engse206/handouts/w03-checksheet.html) | กรอกทั้งวัน คนเดียวกรอกส่วนของทีม |
+| [ใบงานออนไลน์ครั้งที่ 3](https://se-rmutl.github.io/engse206/handouts/w03-checksheet.html) | ทำจากหน้านี้หน้าเดียว ขั้น 1–8 ให้ทีมพิมพ์ในเครื่องเดียว |
 | [ใบงาน W03](https://se-rmutl.github.io/engse206/handouts/w03-lab.html) · [ใบงาน W04](https://se-rmutl.github.io/engse206/handouts/w04-lab.html) | รายละเอียดเต็มของแต่ละขั้น |
 | [แผ่นบันทึกสัมภาษณ์ (PDF)](https://se-rmutl.github.io/engse206/handouts/pdf/ENGSE206-W03-evidence-sheet.pdf) | จดตอนสัมภาษณ์ แผ่นละหนึ่งคน |
 | [แม่แบบ SRS-02](../templates/SRS-02-requirements.md) · [แม่แบบบทสนทนา AI](../templates/W03-ai-interview.md) | คัดลอกไปที่ `srs/` |
@@ -34,5 +34,4 @@
 - [ ] `srs/SRS-02-requirements.md` ส่วน ก. อย่างน้อย 6 แถว ส่วน ข. อย่างน้อยหนึ่งประเด็น
 - [ ] `srs/SRS-01-problem.md` ข้อ 8 บอกแล้วว่า Q ไหนตอบแล้ว ไหนยังค้าง
 - [ ] `srs/W03-ai-interview.md` บทสนทนากับ AI
-- [ ] `srs/W03-lab-record.md` บันทึกแล็บที่คัดลอกจากเช็กชีต
 - [ ] `individual/practice-รหัสนักศึกษา.md` มี IND-W04 ของทุกคน (IND-W03 ทำต่อหลังเรียนได้)
