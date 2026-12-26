@@ -18,7 +18,7 @@
 | `DES-05-next-steps.md` | `design/DES-05-next-steps.md` | 11 | A2 |
 | `A6-ID.md` | `individual/A6-รหัสนักศึกษา.md` | 4 (ในคาบ) | A6 รายคน |
 | `A5-evidence-ID.md` | `individual/A5-evidence-รหัสนักศึกษา.md` | 10 (ท้ายคาบ) | ประกอบ A5 |
-| `practice-ID.md` | `individual/practice-รหัสนักศึกษา.md` | 2 | ไม่คิดคะแนน |
+| `practice-ID.md` | `individual/practice-รหัสนักศึกษา.md` | 3 | ไม่คิดคะแนน |
 
 วันครบกำหนดจริงดูที่[หน้าสิ่งที่ต้องส่งของเว็บรายวิชา](https://se-rmutl.github.io/engse206/deliverables.html)
 
